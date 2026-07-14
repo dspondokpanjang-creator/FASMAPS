@@ -1,0 +1,6 @@
+{
+  "name": "FASMaps",
+  "description": "Fast Accurate Survey Maps - A professional GIS offline-first survey mapping tool with multi-layer support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
